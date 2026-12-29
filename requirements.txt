@@ -1,0 +1,8 @@
+# Phase 1: Core, DB, UI
+sqlalchemy>=2.0,<3.0
+pydantic>=2.0,<3.0
+streamlit>=1.35
+pandas>=2.0
+openpyxl>=3.1
+python-dotenv>=1.0
+pytest>=8.0
